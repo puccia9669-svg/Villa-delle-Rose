@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Villa delle Rose – Case Study UI Premium</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #F6F2EA;
+    color: #1A1A1A;
+}
+
+/* ===== Sezioni ===== */
+.section { width: 100%; padding: 80px 80px; box-sizing: border-box; }
+.center { text-align: center; }
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+h2 { 
+    font-family: 'Playfair Display', serif; 
+    font-size: 36px; 
+    font-weight: 700;
+    margin-bottom: 16px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+p { 
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 18px; 
+    max-width: 640px; 
+    line-height: 1.6; 
+    margin: 0 auto 20px auto; 
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.8s ease-out;
+}
+
+.divider { width: 80px; height: 3px; background: #B23AAE; margin: 16px auto 24px auto; opacity:0; transform: scaleX(0); transition: all 0.8s ease-out; }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    justify-items: center;
+}
+
+.grid img, .grid .component {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 24px;
+    box-shadow: 0 40px 120px rgba(0,0,0,0.15), 0 0 60px rgba(178,58,174,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.8s ease-out;
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.grid img:hover, .grid .component:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 60px 150px rgba(0,0,0,0.25), 0 0 80px rgba(178,58,174,0.25);
+}
+
+.large-img {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 32px;
+    box-shadow: 0 40px 120px rgba(0,0,0,0.15), 0 0 60px rgba(178,58,174,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.8s ease-out;
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.large-img:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 50px 140px rgba(0,0,0,0.2), 0 0 70px rgba(178,58,174,0.2);
+}
+
+.row { display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; }
+
+/* ===== Bottoni e testo design system ===== */
+.component-button {
+    padding: 16px 24px;
+    border-radius: 12px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    margin: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.8s ease-out;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.component-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 50px rgba(178,58,174,0.25);
+}
+
+.primary { background-color: #B23AAE; color: #FFFFFF; }
+.secondary { background-color: #F6F2EA; color: #B23AAE; border: 2px solid #B23AAE; }
+.disabled { background-color: #DDD; color: #888; cursor: not-allowed; }
+
+.component-text { 
+    text-align: center; 
+    margin: 8px; 
+    font-family: 'Inter', sans-serif; 
+    font-weight: 700; 
+    font-size: 18px; 
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.8s ease-out;
+}
+
+.spacer { height: 60px; }
+
+.fade-in { opacity: 1 !important; transform: translateY(0) !important; }
+.fade-scale { opacity: 1 !important; transform: scaleX(1) !important; }
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="section center" style="background:#FFFFFF;">
+    <h1 class="fade-item">Villa delle Rose</h1>
+    <div class="divider fade-item"></div>
+    <p class="fade-item">UI Case Study – Esperienza Mobile per BnB di Lusso</p>
+    <div class="spacer"></div>
+    <img src="C:\Users\Utente\Desktop\Amministrazione\Alessandro\Progetto\Immagini\Mockup-homepage.png" class="large-img fade-item" alt="Mockup App iPhone">
+</section>
+
+<!-- Sfida / Esperienza raffinata -->
+<section class="section center" style="background:#F4EDE4;">
+    <h2 class="fade-item">Progettare l’eleganza digitale</h2>
+    <p class="fade-item">Creare un’app mobile che trasmetta calma, lusso e semplicità, con un flusso di prenotazione chiaro, coerente con l’identità del brand e intuitivo per l’utente.</p>
+    <div class="spacer"></div>
+    <img src="C:\Users\Utente\Desktop\Amministrazione\Alessandro\Progetto\Immagini\Stanze.png" class="large-img fade-item" alt="Schermata Stanze">
+</section>
+
+<!-- Booking Flow -->
+<section class="section center" style="background:#FFFFFF;">
+    <h2 class="fade-item">Booking Flow</h2>
+    <div class="row">
+        <img src="C:\Users\Utente\Desktop\Amministrazione\Alessandro\Progetto\Immagini\checkin-enter-data.png" class="large-img fade-item" alt="Check in inserimento dati">
+        <img src="C:\Users\Utente\Desktop\Amministrazione\Alessandro\Progetto\Immagini\checkin.png" class="large-img fade-item" alt="Check in">
+    </div>
+    <p class="fade-item" style="margin-top:24px;">Flusso di prenotazione semplice e intuitivo, progettato per guidare l’utente fino alla conferma senza attriti.</p>
+</section>
+
+<!-- Design System -->
+<section class="section center" style="background:#F6F2EA;">
+    <h2 class="fade-item">Design System</h2>
+    <p class="fade-item">Bottoni e testi coerenti con il brand, rispettando colori, pesi e tipografia definiti dal design system per uniformità e chiarezza.</p>
+    <div class="grid">
+        <button class="component-button primary fade-item">Primario</button>
+        <button class="component-button secondary fade-item">Secondario</button>
+        <button class="component-button disabled fade-item">Disabilitato</button>
+
+        <div class="component-text fade-item">Titolo H1</div>
+        <div class="component-text fade-item">Titolo H2</div>
+        <div class="component-text fade-item">Paragrafo / Testo descrittivo</div>
+    </div>
+</section>
+
+<!-- Tutti i mockup finali -->
+<section class="section center" style="background:#FFFFFF;">
+    <h2 class="fade-item">Tutte le schermate dell'app</h2>
+    <div class="grid">
+        <img src="C:\Users\Utente\Desktop\Amministrazione\Alessandro\Progetto\Immagini\Stanze.png" class="fade-item" alt="Schermata Stanze">
+        <img src="C:\Users\Utente\Desktop\Amministrazione\Alessandro\Progetto\Immagini\Contatti.png" class="fade-item" alt="Schermata Contatti">
+        <img src="C:\Users\Utente\Desktop\Amministrazione\Alessandro\Progetto\Immagini\Messaggio inviato.png" class="fade-item" alt="Schermata Messaggio Inviato">
+        <img src="C:\Users\Utente\Desktop\Amministrazione\Alessandro\Progetto\Immagini\Prenotazione-effettuata.png" class="fade-item" alt="Schermata Prenotazione Effettuata">
+        <img src="C:\Users\Utente\Desktop\Amministrazione\Alessandro\Progetto\Immagini\Lista-Servizi.png" class="fade-item" alt="Lista Servizi">
+        <img src="C:\Users\Utente\Desktop\Amministrazione\Alessandro\Progetto\Immagini\menu-tendina.png" class="fade-item" alt="Menù a tendina">
+        <img src="C:\Users\Utente\Desktop\Amministrazione\Alessandro\Progetto\Immagini\scrivici.png" class="fade-item" alt="Scrivici">
+    </div>
+</section>
+
+<!-- Final Interface -->
+<section class="section center" style="background:#F4EDE4;">
+    <h2 class="fade-item">Interfaccia Finale</h2>
+    <img src="C:\Users\Utente\Desktop\Amministrazione\Alessandro\Progetto\Immagini\Prenotazione-effettuata.png" class="large-img fade-item" alt="Schermata Prenotazione Effettuata">
+</section>
+
+<script>
+// Fade-in al scroll
+const fadeItems = document.querySelectorAll('.fade-item');
+const fadeOnScroll = () => {
+    const windowBottom = window.innerHeight + window.scrollY;
+    fadeItems.forEach(item => {
+        const itemTop = item.offsetTop + item.offsetHeight / 4;
+        if (windowBottom > itemTop) {
+            item.classList.add('fade-in');
+        }
+    });
+};
+
+window.addEventListener('scroll', fadeOnScroll);
+window.addEventListener('load', fadeOnScroll);
+</script>
+
+</body>
+</html>
